@@ -17,7 +17,8 @@ export function createApp({ store, matchService, predictionService, simulator, i
     .split(',')
     .map((s) => s.trim().replace(/^["']|["']$/g, '').replace(/\/+$/, ''))
     .filter(Boolean);
-    allowedOrigins.push('Allowed origins:', allowedOrigins);
+    allowedOrigins.push('https://krikbuzz-live-1-21qz.onrender.com/');
+    console.log("Allowed origins:",allowedOrigins);
 
   app.use(
     cors({
