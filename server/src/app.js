@@ -15,8 +15,9 @@ export function createApp({ store, matchService, predictionService, simulator, i
 
   const allowedOrigins = env.clientOrigin
     .split(',')
-    .map((s) => s.trim())
+    .map((s) => s.trim().replace(/^["']|["']$/g, '').replace(/\/+$/, ''))
     .filter(Boolean);
+    console.log('Allowed origins:', allowedOrigins);
 
   app.use(
     cors({
