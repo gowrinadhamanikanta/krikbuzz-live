@@ -17,7 +17,7 @@ export function createApp({ store, matchService, predictionService, simulator, i
     .split(',')
     .map((s) => s.trim().replace(/^["']|["']$/g, '').replace(/\/+$/, ''))
     .filter(Boolean);
-    console.log('Allowed origins:', allowedOrigins);
+    allowedOrigins.push('Allowed origins:', allowedOrigins);
 
   app.use(
     cors({
